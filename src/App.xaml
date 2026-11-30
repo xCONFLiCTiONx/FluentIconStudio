@@ -52,6 +52,19 @@
    </DrawingBrush.Drawing>
   </DrawingBrush>
 
+  <!-- Suppress WPF's default dotted keyboard focus adorner globally (including on Alt / Alt+Tab) -->
+  <Style x:Key="{x:Static SystemParameters.FocusVisualStyleKey}" TargetType="Control">
+   <Setter Property="Template">
+    <Setter.Value>
+     <ControlTemplate/>
+    </Setter.Value>
+   </Setter>
+  </Style>
+  <Style TargetType="ScrollViewer">
+   <Setter Property="Focusable" Value="False"/>
+   <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+  </Style>
+
   <Style TargetType="{x:Type Window}">
    <Setter Property="Background" Value="{StaticResource WindowBg}"/>
    <Setter Property="Foreground" Value="{StaticResource TextMain}"/>
