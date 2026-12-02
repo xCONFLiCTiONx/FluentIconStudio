@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Builds the standalone Inno Setup 6 installer (FluentIconStudio-Setup.exe) for Fluent Icon Studio.
+    Builds the standalone Inno Setup 6 installer (FluentIconStudio-Setup.exe) for FluentIconStudio.
 
 .DESCRIPTION
     Packages %LOCALAPPDATA%\xPrograms\FluentIconStudio into a non-MSI
@@ -32,7 +32,7 @@ if ([string]::IsNullOrWhiteSpace($OutputDir)) {
     $OutputDir = $repoRoot
 }
 $folderName    = "FluentIconStudio"
-$appName       = "Fluent Icon Studio"
+$appName       = "FluentIconStudio"
 $installerBase = "FluentIconStudio-Setup"
 $exeName       = "FluentIconStudio.exe"
 $version       = "1.0.0"
